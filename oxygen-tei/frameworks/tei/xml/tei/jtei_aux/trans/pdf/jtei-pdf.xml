@@ -17,7 +17,7 @@
   
   <target name="transform-fo">
     <delete file="${cfd}/${dest.file.basename}.fo"/>
-    <java classname="net.sf.saxon.Transform">
+    <java classname="net.sf.saxon.Transform" fork="true">
       <arg value="-target:HE"/>
       <arg value="-s:${cfd}/${cfne}"/>
       <arg value="-xsl:${transformations.base}/pdf/to.xsl"/> 
